@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "tideworks.io",
+        "calcartage.com",
+        "fcllogistics.com",
+        "bankonline.com"
+      ]
+    }
+  ]
+}
