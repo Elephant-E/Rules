@@ -3,24 +3,11 @@
   "rules": [
     {
       "domain_suffix": [
-        "tungee.com", 
-        "weiwenjia.com", 
-        "tradesparq.com",
-        "hb56.com",
-        "gdtspace.com",
-        "hunan-bank.com",
-        "codeflagai.com",
-        "digimon.ink",
-        "4portun.com",
-        "emos.club"
-      ],
-      "domain": [        
-        "ggt-broker.com",
-        "ggt-world.com",
-        "mediaa.qdz1.top"
+        "hunan-bank.com"
       ],
       "domain_Keyword": [
-        "opencode"
+        "opencode",
+        "emos"
       ]
     }
   ]
