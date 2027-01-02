@@ -2,11 +2,9 @@
   "version": 2,
   "rules": [
     {
-      "domain": [
-        "api.1e.lol"
-      ],
       "domain_suffix": [
-        "hunan-bank.com"
+        "hunan-bank.com",
+        "1e.lol"
       ],
       "domain_Keyword": [
         "opencode",
