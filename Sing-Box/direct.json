@@ -2,6 +2,9 @@
   "version": 2,
   "rules": [
     {
+      "domain": [
+        "api.1e.lol"
+      ],
       "domain_suffix": [
         "hunan-bank.com"
       ],
